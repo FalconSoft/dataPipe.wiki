@@ -9,4 +9,4 @@ Parsing data (csv, tsv, psv)
     * **takeWhile** - (line: string) => boolean - a callback function that is called each time before parsing a row. If function returns false - it stops parsing anywhere further.
     * **parseFields** - {fieldName: fieldType ('datetime' | 'number' | 'boolean')} - a list of fields what should be parsed as date, number or boolean
     * **elementSelector** - (item: [key: string]=>string) => [key: string]=>any - elementSelector is a call back function that is called each time a line is parsed as a map <string: string>. Use it for more advanced data transformations
-    * ""httpOptions** - it is used with http URL request. Following fields could be configured: method: 'GET' | 'POST' | 'PUT' | 'DELETE', httpHeaders: {}, body: {} , 
+    * **httpOptions** - it is used with http URL request. Following fields could be configured: method: 'GET' | 'POST' | 'PUT' | 'DELETE', httpHeaders: {}, body: {} , 
