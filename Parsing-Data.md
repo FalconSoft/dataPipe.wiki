@@ -1,6 +1,6 @@
 Parsing data (csv, tsv, psv)
 
-`dataPipe()` methods provides a method to load data from commonly recognizable data formats like: CSV, TSV, PSV - fromCsv. Which has two parameters:
+`dataPipe().fromCsv(contentOrUrlOrPath[, options])` methods provides a method to load data from commonly recognizable data formats like: CSV, TSV, PSV - fromCsv. Which has two parameters:
  - contentOrUrlOrPath -  a string parameter what can load data either from string content or a URL path (a simple fetch) or path (works for NodeJS only)
  - options - an optional configurable object with the following properties:
     * **separator** - default is ','
